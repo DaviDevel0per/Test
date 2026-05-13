@@ -10,6 +10,7 @@ local RunService = game:GetService("RunService")
 -- | Requires |
 
 print("Fiz um monte de mudança, teste.com")
+print("outra mudança de teste")
 
 local Packet = require(ReplicatedStorage.Packages.Packet)
 local PacketsInfo = require(ReplicatedStorage.Shared.PacketsInfo)
