@@ -1,0 +1,15 @@
+[package]
+name = "davi/test"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+# Librarys do Replicated
+[dependencies]
+Packet = "enzzyfrenzzy/packet@1.7.0"
+
+
+# Librarys apenas do Server
+[server-dependencies]
+ProfileService = "firebird702/profileservice@1.1.0"
+
